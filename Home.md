@@ -5,4 +5,7 @@ Shopping Assistant Status:
 * store item update
 * store item create
 
+Phone app screen shots:
 https://github.com/eduardkorat/ek/blob/ShopAPhoneApp/ShopAStoreItemsPage.PNG
+https://github.com/eduardkorat/ek/blob/ShopAPhoneApp/ShopAStoreItemDetailPage.PNG
+https://github.com/eduardkorat/ek/blob/ShopAPhoneApp/ShopAStoreItemCreatePage.PNG
