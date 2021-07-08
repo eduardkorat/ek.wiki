@@ -1,4 +1,4 @@
-Shopping Assistant Status:
+Shopping Assistant Phone App Status:
 
 07-08-21: minimal phone app pages for 
 * store item list
