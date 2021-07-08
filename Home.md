@@ -4,3 +4,5 @@ Shopping Assistant Status:
 * store item list
 * store item update
 * store item create
+
+/Users/i801958/Downloads/IMG_0228.PNG
